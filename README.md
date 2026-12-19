@@ -18,4 +18,4 @@
 | HTML | ⭐⭐⭐ |
 | CSS | ⭐⭐⭐ |
 | Git | ⭐⭐⭐ |
-| JavaScript | ⭐ |open -a "Visual Studio Code" README.md
+| JavaScript | ⭐ |
